@@ -19,7 +19,7 @@ Easily add, edit, delete, and mark tasks as complete.
 - CSS3 🎭  
 
 ## 📸 Screenshot  
-![Preview](./screenshot.png)  
+![Preview](screenshot.JPG)  
 
 ## 📦 Installation & Setup  
 1. Clone the repository  
