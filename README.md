@@ -19,9 +19,9 @@ Easily add, edit, delete, and mark tasks as complete.
 - CSS3 🎭  
 
 ## 📸 Screenshot  
-![Preview](./screenshot.jpg) 
+![Preview](./screenshot.png)  
 
 ## 📦 Installation & Setup  
 1. Clone the repository  
    ```bash
-   git clone https://github.com/your-username/to-do-list-app.git
+   git clone https://github.com/Vallarasu-KSG/to-do-list.git
