@@ -19,7 +19,7 @@ Easily add, edit, delete, and mark tasks as complete.
 - CSS3 🎭  
 
 ## 📸 Screenshot  
-![Preview](./screenshot.jpg)  
+![Preview](https://github.com/Vallarasu-KSG/to-do-list/blob/main/screenshot.jpg)  
 
 ## 📦 Installation & Setup  
 1. Clone the repository  
